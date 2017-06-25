@@ -18,9 +18,9 @@ Simple connect four game for two players, where the player connecting four field
 
 Congratulations!
 
-###################################
-######                       ######
-###### Player 2 is a winner! ######
-######                       ######
-###################################
+*********************************
+*****                       *****
+***** Player 2 is a winner! *****
+*****                       *****
+*********************************
 
